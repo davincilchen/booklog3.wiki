@@ -3,7 +3,7 @@
 ## Overview
 
 | Method  | API Path | Permission | Description | MongoDB Ops
-|:-----|:------|:------|:----------|:---------------|:------------|
+|:-----|:------|:----------|:---------------|:------------|
 | GET | /1/post | Public | 讀取所有文章資訊 | aggregate([$project, $group])
 | GET | /1/post/:id | Public | 讀取指定的文章 (ID) | find({ _id: id })
 | GET | /1/post/subject/:subject | Public | 讀取指定的文章 (Subject) | find({ subject: url, isActive: true })
